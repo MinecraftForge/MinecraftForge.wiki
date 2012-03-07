@@ -1,1 +1,1 @@
-Welcome to the MinecraftForge wiki!
+[Frequently Asked Questions](FAQ)
