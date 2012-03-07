@@ -9,6 +9,6 @@ All clients need http://www.minecraftforum.net/topic/75440-v123-risugamis-mods-e
 
 Clients connecting to servers also need SDK ModLoaderMP, again linked in the dependency section of the above thread.
 
-Servers also need SDK ModLoaderMP installed, but do not need ModLoader installed first.
+Servers also need SDK ModLoaderMP installed, but do not need ModLoader installed.
 
 In case the main download thread is inaccessible, here is the http://www.minecraftforum.net/topic/86765-123-sdks-mods-v2-mar-6-modloadermp-bug-fixes/ SDK ModLoaderMP source thread.
