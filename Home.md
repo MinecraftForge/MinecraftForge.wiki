@@ -1,8 +1,8 @@
 [Frequently Asked Questions](wiki/FAQ)  
 [Forum](http://minecraftforge.net)
 
-Forge has an [automated build system](http://lexmanos.no-ip.org:8080/job/Forge/).  
-It provides downloads for both [Recommended](http://lexmanos.no-ip.org:8080/job/Forge/Recommended/) (stable) and [Development](http://lexmanos.no-ip.org:8080/job/Forge/lastStableBuild/) versions.
+Forge has an [automated build system](http://jenkins.minecraftforge.net/job/Forge/).  
+It provides downloads for both [Recommended](http://jenkins.minecraftforge.net/job/Forge/Recommended/) (stable) and [Development](http://jenkins.minecraftforge.net/job/Forge/lastStableBuild/) versions.
 
 All clients need [ModLoader](http://www.minecraftforum.net/topic/75440-/) installed first; the currently tested version is linked from the main downloads thread in the dependency section.
 All servers for MC 1.2.5+ need FML (which is included with Forge).
