@@ -1,8 +1,7 @@
-[Frequently Asked Questions](wiki/FAQ)  
-[Forum](http://minecraftforge.net)
+[FAQ](wiki/FAQ)  
+[MinecraftForums Page](http://minecraftforge.net)
 
-Forge has an [automated build system](http://jenkins.minecraftforge.net/job/Forge/).  
-It provides downloads for both [Recommended](http://jenkins.minecraftforge.net/job/Forge/Recommended/) (stable) and [Development](http://jenkins.minecraftforge.net/job/Forge/lastStableBuild/) versions.
+See [here](http://files.minecraftforge.net) for the latest Forge versions.
 
 **Old Versions** (prior to MC 1.2.5)
 
