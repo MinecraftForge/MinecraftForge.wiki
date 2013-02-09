@@ -1,7 +1,7 @@
 [FAQ](wiki/FAQ)  
 [MinecraftForums Page](http://minecraftforge.net)
 
-See [here](http://files.minecraftforge.net) for the latest Forge versions.
+See [here](http://files.minecraftforge.net) for the latest/recommended Forge versions.
 
 **Old Versions** (prior to MC 1.2.5)
 
