@@ -1,9 +1,16 @@
-[FAQ](wiki/FAQ)  
-[MinecraftForums Page](http://minecraftforge.net)
+[FAQ](https://github.com/MinecraftForge/MinecraftForge/wiki/FAQ)  
 
-See [here](http://files.minecraftforge.net) for the latest/recommended Forge versions.
+[Contributing to Forge](https://github.com/MinecraftForge/MinecraftForge/wiki/If-you-want-to-contribute-to-Forge)  
+
+[MinecraftForge Forums](http://minecraftforge.net)
+
+[MinecraftForge Wiki](http://www.minecraftforge.net/wiki/)
+
+[MinecraftForge Downloads](http://files.minecraftforge.net/)
+
+[MinecraftForum Page](http://www.minecraftforum.net/topic/514000-)
 
 **Old Versions** (prior to MC 1.2.5)
 
-* Clients connecting to servers will need [SDK's ModLoaderMP](http://www.minecraftforum.net/topic/86765-/), also linked in the dependency section of the above thread. (Even older versions will need the other MLMP)
+* Clients connecting to servers will need [Risugami's ModLoader](http://www.minecraftforum.net/topic/75440-) and [SDK's ModLoaderMP](http://www.minecraftforum.net/topic/86765-) (Even older versions will need the other MLMP).
 * Servers also need SDK ModLoaderMP installed, but do not need ModLoader installed.
