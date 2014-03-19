@@ -2,11 +2,11 @@ Prerequisites: Eclipse (3.7 or better is probably good), Ant 1.8.2+ (the java bu
 
 1. Fork the MinecraftForge repository
 2. Clone your repository, and make sure you initialize the FML submodule (`git clone --recursive [your URL]`)
-3. Run "setup.py". If you're on Windows, do `.\fml\python\python_fml.exe setup.py` from your Forge root. If you're on Mac or Linux, you probably already have Python installed and can do `python setup.py`. This also sets up FML
+3. Run "gradlew setupForge eclipse". If you're on Windows, do `.\fml\python\python_fml.exe setup.py` from your Forge root. If you're on Mac or Linux, you probably already have Python installed and can do `python setup.py`. This also sets up FML
 4. You will have an "eclipse" folder in your Forge root. There will be two projects - "Clean" and "Forge". Make your changes to "Forge"
 
 - Make sure you run and test your changes
-- Run "update_patches.py" (in the Forge root) to generate patch files for Minecraft base classes
+- Run "gradlew genPatches" (in the Forge root) to generate patch files for Minecraft base classes
 - Submit a pull request. Explain as much as you did
 
 ### Tips
