@@ -1,4 +1,4 @@
-Prerequisites: Eclipse (3.7 or better is probably good), Ant 1.8.2+ (the java build tool)
+Prerequisites: Eclipse (3.7 or better is probably good), Git (any version, must be on system PATH))
 
 1. Fork the MinecraftForge repository
 2. Clone your repository, and make sure you initialize the FML submodule (`git clone --recursive [your URL]`)
