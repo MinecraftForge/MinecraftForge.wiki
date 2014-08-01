@@ -57,7 +57,7 @@ return false;
 But do:
 ```
 this.setBeenAttacked();
-++ if(condition) return false;
+++ if(isCondition) return false;
 this.health = (int)((float)this.health - p_70097_2_);
 
 if (this.health <= 0)
