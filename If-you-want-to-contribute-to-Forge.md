@@ -34,7 +34,7 @@ if (this.health <= 0)
 }
 
 return false;
-//<snip
+//snip
 ```
 Lets say we add an `if`-statement between `this.setBeenAttacked();` and `this.health = (int)((float)this.health - p_70097_2_);`. It seems that `if`-statements get extra spaces/line breaks in the original code. However, when contributing to a `java.patch`-file you should always try to keep the changes as minimal as possible.
 So, don't do:
