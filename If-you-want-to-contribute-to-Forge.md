@@ -96,7 +96,7 @@ import net.minecraftforge.otherimports
 //snip
 ```
 Instead try to code it as:
-```
+```java
 //snip
 import net.minecraft.otherimports
 import net.minecraftforge.otherimports
