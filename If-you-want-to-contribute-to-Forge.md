@@ -1,8 +1,8 @@
 Prerequisites: Eclipse (3.7 or better is probably good), Git (any version, must be on system PATH))
 
 1. Fork the MinecraftForge repository
-2. Clone your repository, and make sure you initialize the FML submodule (`git clone --recursive [your URL]`)
-3. Run "gradlew setupForge eclipse". This also sets up FML
+2. Clone your repository~~, and make sure you initialize the FML submodule (`git clone --recursive [your URL]`)~~
+3. Run "gradlew setupForge". ~~This also sets up FML~~
 4. You will have an "eclipse" folder in your Forge root. There will be two projects - "Clean" and "Forge". Make your changes to "Forge"
 
 - Make sure you run and test your changes
@@ -22,7 +22,7 @@ This section applies to the `ClassName.java.patch` section of your contributions
 Whenever a new update of Minecraft is released, these patches are applied to the original code provided by Mojang. To increase compatibility please keep the following conventions:
 
 #### While coding:
-- Prevent to add extra spaces/line breaks, even when there are already existing ones in the code between statements. Below is an example that comes from `net.minecraft.entity.item.EntityItem#attackEntityFrom(DamageSourc, float)`:
+- Prevent to add extra spaces/line breaks, even when there are already existing ones in the code between statements. Below is an example that comes from `net.minecraft.entity.item.EntityItem#attackEntityFrom(DamageSource, float)`:
 ```java
 //snip
 this.setBeenAttacked();
