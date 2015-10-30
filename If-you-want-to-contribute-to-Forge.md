@@ -1,9 +1,11 @@
-Prerequisites: Eclipse (3.7 or better is probably good), Git (any version, must be on system PATH))
+Prerequisites: Eclipse {or IntelliJ} (3.7 or better is probably good), Git (any version, must be on system PATH))
 
 1. Fork the MinecraftForge repository
-2. Clone your repository~~, and make sure you initialize the FML submodule (`git clone --recursive [your URL]`)~~
-3. Run "gradlew setupForge". ~~This also sets up FML~~
-4. You will have an "eclipse" folder in your Forge root. There will be two projects - "Clean" and "Forge". Make your changes to "Forge"
+2. Clone your repository
+3. Run "gradlew setupForge".
+4. Find anywhere you want for your IDE workspace. 
+5. Import projects/Clean into your workspace
+6. Import projects/Forge into your workspace
 
 - Make sure you run and test your changes
 - Run "gradlew genPatches" (in the Forge root) to generate patch files for Minecraft base classes
