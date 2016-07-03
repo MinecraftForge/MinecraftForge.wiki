@@ -4,6 +4,8 @@
 
 [MinecraftForge Forums](http://minecraftforge.net)
 
+[MinecraftForge ReadTheDocs](https://mcforge.readthedocs.io/en/latest/)
+
 [MinecraftForge Wiki](http://www.minecraftforge.net/wiki/)
 
 [MinecraftForge Downloads](http://files.minecraftforge.net/)
