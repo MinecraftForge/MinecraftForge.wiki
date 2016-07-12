@@ -2,13 +2,13 @@ Prerequisites: Eclipse {or IntelliJ} (3.7 or better is probably good), Git (any 
 
 1. Fork the MinecraftForge repository
 2. Clone your repository
-3. Run "gradlew setupForge".
+3. Run `gradlew setupForge`.
 4. Find anywhere you want for your IDE workspace. 
 5. Import projects/Clean into your workspace
 6. Import projects/Forge into your workspace
 
 - Make sure you run and test your changes
-- Run "gradlew genPatches" (in the Forge root) to generate patch files for Minecraft base classes
+- Run `gradlew genPatches` (in the Forge root) to generate patch files for Minecraft base classes
 - Submit a pull request. Explain as much as you did
 
 ### Tips
