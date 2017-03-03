@@ -9,6 +9,7 @@ Prerequisites: Eclipse {or IntelliJ} (3.7 or better is probably good), Git (any 
 
 - Make sure you run and test your changes
 - Run `gradlew genPatches` (in the Forge root) to generate patch files for Minecraft base classes
+- Sign [Contributor License Agreement](https://cla-assistant.io/MinecraftForge/MinecraftForge)
 - Submit a pull request. Explain as much as you did
 
 ### Tips
