@@ -2,7 +2,7 @@ Prerequisites: Eclipse {or IntelliJ} (3.7 or better is probably good), Git (any 
 
 1. Fork the MinecraftForge repository
 2. Clone your repository
-3. Run `gradlew setupForge`.
+3. Run `gradlew setup`.
 4. Find anywhere you want for your IDE workspace. 
 5. Import projects/Clean into your workspace
 6. Import projects/Forge into your workspace
