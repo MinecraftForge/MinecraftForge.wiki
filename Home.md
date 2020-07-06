@@ -1,4 +1,4 @@
-[Frequently Asked Questions](https://github.com/MinecraftForge/MinecraftForge/wiki/FAQ)  
+[Frequently Asked Questions](https://github.com/MinecraftForge/MinecraftForge/wiki/Frequently-Asked-Questions)  
 
 [Contributing to Forge](https://github.com/MinecraftForge/MinecraftForge/wiki/If-you-want-to-contribute-to-Forge)  
 
