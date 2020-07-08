@@ -16,7 +16,7 @@ The Sponge project is not officially affiliated with the Forge project. Please r
 
 ## I have a crash/bug, and none of the above applies!
 
-Please report your crashes and bug reports to the [Forge Support Forum][supportforum] first.  The issues tracker is only for final, confirmed bug reports, and complete feature requests.
+Please report your crashes and bug reports to the [Forge Support Forum][supportforum] first. Post your log files (`debug.log` for most issues) to a pastebin site ([Pastebin][pastebin], [Hastebin][hastebin], [GitHub Gists][gists]). The issues tracker is only for final, confirmed bug reports, and complete feature requests.
 
 ## Where can I find mods for Forge?
 
@@ -55,3 +55,6 @@ If you can write the code, please submit a Pull Request, and it will be reviewed
 [ATdocs]: https://github.com/MinecraftForge/AccessTransformers/blob/master/FMLAT.md
 [contribute]: https://github.com/MinecraftForge/MinecraftForge/blob/1.16.x/docs/CONTRIBUTING.md
 [forgedocs]: https://mcforge.readthedocs.io/en/latest/
+[pastebin]: https://pastebin.com/
+[hastebin]: https://hastebin.com/
+[gists]: https://gist.github.com/
