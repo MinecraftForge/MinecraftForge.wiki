@@ -4,7 +4,7 @@ We will only support two versions at any one time: the _Active_ version, and the
 
 #### If you are asking for any support for an unsupported version: *We cannot and will not help you.*
 
-Critical fixes will be released for older versions, but they will never be supported. If you need support, _please update to a modern version of Minecraft_.
+Only critical, _absolute game stopping_ fixes will be released for older versions, but they will never be supported. If you need support, _please update to a modern version of Minecraft_.
 
 ## I have a crash/bug/problem with OptiFine / OptiForge!
 
