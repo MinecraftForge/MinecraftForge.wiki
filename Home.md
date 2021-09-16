@@ -7,3 +7,5 @@
 [Minecraft Forge Documentation](https://mcforge.readthedocs.io/en/latest/)
 
 [Minecraft Forge Downloads](https://files.minecraftforge.net/)
+
+[Forge Discord](https://discord.gg/forge)
