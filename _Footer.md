@@ -1,1 +1,1 @@
-Minecraft Forge: a free, open-source modding API for Minecraft: Java edition.
+Minecraft Forge: an open-source modding API for Minecraft: Java Edition.
