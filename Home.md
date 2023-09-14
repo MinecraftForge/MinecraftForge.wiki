@@ -8,4 +8,4 @@
 
 [Minecraft Forge Downloads](https://files.minecraftforge.net/)
 
-[Forge Discord](https://discord.gg/forge)
+[Forge Discord](https://discord.minecraftforge.net/)
