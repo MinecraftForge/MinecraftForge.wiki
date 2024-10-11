@@ -31,8 +31,7 @@ Whenever a new update of Minecraft is released, these patches are applied to the
 this.setBeenAttacked();
 this.health = (int)((float)this.health - p_70097_2_);
 
-if (this.health <= 0)
-{
+if (this.health <= 0) {
     this.setDead();
 }
 
@@ -45,12 +44,11 @@ So, don't do:
 //snip
 this.setBeenAttacked();
 ++
-++  if(isCondition) return false;
+++  if (isCondition) return false;
 ++
 this.health = (int)((float)this.health - p_70097_2_);
 
-if (this.health <= 0)
-{
+if (this.health <= 0) {
     this.setDead();
 }
 
@@ -61,11 +59,10 @@ But do:
 ```java
 //snip
 this.setBeenAttacked();
-++ if(isCondition) return false;
+++ if (isCondition) return false;
 this.health = (int)((float)this.health - p_70097_2_);
 
-if (this.health <= 0)
-{
+if (this.health <= 0) {
     this.setDead();
 }
 
@@ -76,17 +73,15 @@ return false;
 - In spirit of the previous point: prevent to add more lines than necessary. If you can reduce your statement to one single line, please do so.
 Example here is an `if`-statement that could be written as follows to improve readability:
 ```java
-if((float)this.field_70291_e - p_70097_2_ <= 0.0F)
-{
-    if(net.minecraftforge.common.ForgeHooks.onItemDeath(this, p_70097_1_))
-    {
+if ((float)this.field_70291_e - p_70097_2_ <= 0.0F) {
+    if (net.minecraftforge.common.ForgeHooks.onItemDeath(this, p_70097_1_)) {
         return false;
     }
 }
 ```
 However, to keep changes to `.java.patch`-files as minimal as possible. Try to write that statement to one single line:
 ```java
-if((float)this.field_70291_e - p_70097_2_ <= 0.0F && net.minecraftforge.common.ForgeHooks.onItemDeath(this, p_70097_1_)) return false;
+if ((float)this.field_70291_e - p_70097_2_ <= 0.0F && net.minecraftforge.common.ForgeHooks.onItemDeath(this, p_70097_1_)) return false;
 ```
 - Prevent using imports and try using full qualifications in the code. Using imports will generate extra lines in patch-files which can be prevented. Imports that are already in the file are not your concern. Example below:
 ```java
